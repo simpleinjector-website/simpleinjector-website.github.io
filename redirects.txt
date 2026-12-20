@@ -144,6 +144,7 @@ asyncscope	https://docs.simpleinjector.org/en/latest/lifetimes.html#per-executio
 threadscope	https://docs.simpleinjector.org/en/latest/lifetimes.html#per-lifetime-scope
 console	https://docs.simpleinjector.org/en/latest/consoleintegration.html
 registering-plugins-dynamically	https://docs.simpleinjector.org/en/latest/advanced.html#registering-plugins-dynamically
+create-hybrid-obsolete	https://docs.simpleinjector.org/en/5.0/createcustom-and-createhybrid-marked-obsolete.html
 
 # Exception message redirects
 depr1	https://docs.simpleinjector.org/en/2.8/injectproperties-is-deprecated.html
